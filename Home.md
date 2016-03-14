@@ -1,3 +1,5 @@
 Welcome to the SmallGame wiki!
 
- Todo list. 
+***
+
+[Todo](https://github.com/cdhanna/SmallGame/wiki/Todo)
